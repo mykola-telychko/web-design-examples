@@ -20,54 +20,73 @@
 // design history 
 https://nicepage.com/doc/20348/web-design-30
 
-timeline: 
-https://www.w3schools.com/howto/howto_css_timeline.asp
+Таймлайни
 
-https://codepen.io/z5_code/pen/wBwxQda
+Довідковий матеріал
+- https://www.w3schools.com/howto/howto_css_timeline.asp
+  Приклад побудови CSS-таймлайну з W3Schools.
 
-https://codepen.io/vincentscotto/pen/MWMpeQN
+1. Вертикальні, адаптивні та загальні макети
+- https://codepen.io/z5_code/pen/wBwxQda
+  Навчальна шкала з картками про HTML, CSS, JavaScript і фронтенд-фреймворки.
+- https://codepen.io/vincentscotto/pen/MWMpeQN
+  Таймлайн із датами, описами подій і списками; приклад розміщення записів
+  уздовж вертикальної осі.
+- https://codepen.io/kistasaurus/details/WNBWaVr
+  CSS-only mobile-first таймлайн із зображеннями: одна колонка на вузькому
+  екрані та дві на ширшому.
+- https://codepen.io/absolutholz/details/JjxroWL
+  Flexible Timeline — приклад гнучкого компонування часової шкали; у перегляді
+  демо текстовий вміст не відобразився.
+- https://codepen.io/Leokadiusz1/pen/rNZjEwa
+  Таймлайн процесу з послідовними етапами 1–4, заголовком і коротким описом.
+- https://codepen.io/b_hazy/pen/rNrJOba
+  Адаптивний таймлайн на чистому CSS із прикладами досвіду роботи.
+- https://codepen.io/annetawamono/pen/NWzYBKZ
+  Картки подій із датою та довгим текстом; вміст демонстраційний (Lorem ipsum).
+- https://codepen.io/mohamedtharwat/pen/LYdBqdR
+  Simple Responsive Timeline — адаптивна шкала з датами й описами подій.
+- https://codepen.io/Olliebichard/details/ExWppbw
+  Адаптивний таймлайн із пронумерованими картками, зображеннями та описами.
+- https://codepen.io/giannoulakis/pen/XaEZmd
+  Вертикальний таймлайн на HTML/CSS з анімацією та подіями за роками.
 
-https://codepen.io/kistasaurus/details/WNBWaVr
+2. Інтерактивність та анімація
+- https://codepen.io/jkantner/details/NWoVGXx
+  Згортаний таймлайн про історію Unix time; є кнопки розгорнути або згорнути
+  всі записи.
+- https://codepen.io/Fahad-Aameer/pen/poGEyQd
+  Динамічний вертикальний таймлайн: під час прокручування анімується лінія
+  прогресу та маркер.
+- https://codepen.io/nicoHDL/details/YzBPGKP
+  Стрічка останніх оновлень із кнопкою Show all / Show less для розгортання
+  повного списку.
+- https://codepen.io/lomalaumi/pen/PoEvpXy
+  Вертикальні події чергуються ліворуч і праворуч; сусідні блоки можуть
+  перекриватися, щоб ефективніше використовувати простір.
 
-https://codepen.io/menelaosly/pen/rNRbyrj 
-
-https://codepen.io/jkantner/details/NWoVGXx
-
-https://codepen.io/absolutholz/details/JjxroWL
-
-https://codepen.io/Fahad-Aameer/pen/poGEyQd
-
-https://codepen.io/nicoHDL/details/YzBPGKP
-
-https://codepen.io/GilaniRabbu/pen/dyQMXOm
-
-https://codepen.io/italobarrosmepen/pen/poOYopv
-
-https://codepen.io/Leokadiusz1/pen/rNZjEwa
-
-https://codepen.io/b_hazy/pen/rNrJOba
-
-https://codepen.io/annetawamono/pen/NWzYBKZ
-
-https://codepen.io/mohamedtharwat/pen/LYdBqdR
-
-https://codepen.io/mntcrl/details/PoRzmeG
-
-https://codepen.io/DindieWestWood/pen/BaYjxpO
-
-https://codepen.io/lomalaumi/pen/PoEvpXy
-
-https://codepen.io/MarkBoots/pen/OJOqNyB
-
-https://codepen.io/sitesoch/details/ZEKPmbZ
-
-https://codepen.io/depaso/details/GRmbVgE
-
-https://codepen.io/Olliebichard/details/ExWppbw
-
-https://codepen.io/giannoulakis/pen/XaEZmd
-
-https://codepen.io/dquagebeur/pen/JojdqX
+3. Таймлайни з тематичним вмістом
+- https://codepen.io/menelaosly/pen/rNRbyrj
+  Status Timeline — історія зміни статусу товару, наприклад Sold та In stock.
+- https://codepen.io/GilaniRabbu/pen/dyQMXOm
+  Датовані події з текстовими цитатами/описами.
+- https://codepen.io/italobarrosmepen/pen/poOYopv
+  Таймлайн про розвиток технологій із португаломовними описами.
+- https://codepen.io/mntcrl/details/PoRzmeG
+  Події за місяцями (січень–березень 2022 року) з короткими описами
+  іспанською.
+- https://codepen.io/DindieWestWood/pen/BaYjxpO
+  Сітковий таймлайн фільмів Star Wars за роком виходу, з назвою та режисером.
+- https://codepen.io/MarkBoots/pen/OJOqNyB
+  Список UL, оформлений як картки таймлайну: роки, заголовки й описи.
+- https://codepen.io/sitesoch/details/ZEKPmbZ
+  Картки статей/подій із датою, коротким текстом, автором і посиланням Read more.
+- https://codepen.io/depaso/details/GRmbVgE
+  Історія організації RIETE: ключові роки, публікації та етапи розвитку.
+- https://codepen.io/dquagebeur/pen/JojdqX
+  Таймлайн у стилі стрічки соцмережі: пости, час/джерело та іконки дій.
+  Під час перегляду демо виникла помилка JavaScript, тому поведінку варто
+  перевірити окремо.
 
 trash ref: 
 
